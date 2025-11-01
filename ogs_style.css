@@ -1,0 +1,14 @@
+.avatar-and-ratings-row {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 5px 0;
+  border-radius: 5px;
+}
+
+.username {
+  --username-text-border: #e07000;
+  --username-text-color: #e0e000;
+  text-shadow: -1px -1px 1px var(--username-text-border),
+               -1px 1px 1px var(--username-text-border),
+               1px 1px 1px var(--username-text-border),
+               1px -1px 1px var(--username-text-border);
+}
