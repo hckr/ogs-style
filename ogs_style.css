@@ -1,14 +1,85 @@
+.body {
+  --bg: #1a1a1a;
+  --fg: #bbb;
+  --select-header-bg: #484848;
+  --select-header-fg: #8d8d8d;
+}
+
 .avatar-and-ratings-row {
   background: rgba(255, 255, 255, 0.05);
   padding: 5px 0;
   border-radius: 5px;
 }
 
-.username {
-  --username-text-border: #e07000;
+@property --username-text-border-opacity {
+  syntax: '<number>';
+  initial-value: 0.5;
+  inherits: false;
+}
+
+@keyframes textBorderAnim {
+  50% { --username-text-border-opacity: 1; }
+}
+
+.avatar-and-ratings-row .username {
+  --username-text-border: rgba(224, 112, 0, 0.5);
+  --username-text-border: rgba(224, 112, 0, var(--username-text-border-opacity));
+  
   --username-text-color: #e0e000;
+  
   text-shadow: -1px -1px 1px var(--username-text-border),
                -1px 1px 1px var(--username-text-border),
                1px 1px 1px var(--username-text-border),
                1px -1px 1px var(--username-text-border);
+
+  animation: 3s textBorderAnim infinite;
+
+}
+
+.avatar-and-ratings-row .username .Player-username {
+  font-size: 20pt;
+  display: inline-block;
+  padding: 3px;
+}
+
+@keyframes profilePicAnim {
+  50% {
+    box-shadow: 0 0 3px 3px #329be088;
+  }
+}
+
+.avatar-and-ratings-row .PlayerIcon {
+  border-radius: 50%;
+  display: block;
+  animation: 3s profilePicAnim infinite;
+  box-shadow: 0 0 1px 1px #329be044;
+}
+
+.Card {
+  border-radius: 5px;
+}
+
+.Card h3 {
+  padding-bottom: 10px;
+}
+
+.col-sm-4 h2 {
+  margin-left: 10px;
+}
+
+.current-users-move {
+  background-color: #2b2940 !important;
+}
+
+@media (min-width: 915px) {
+  
+.avatar-and-ratings-row .toggle-container {
+  position: absolute;
+  bottom: 10px;
+}
+  
+.avatar-and-ratings-row .ratings-title {
+  margin-top: 25px;
+}
+
 }
