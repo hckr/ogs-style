@@ -1,8 +1,34 @@
-.body {
-  --bg: #1a1a1a;
-  --fg: #bbb;
-  --select-header-bg: #484848;
-  --select-header-fg: #8d8d8d;
+body {
+  background-color: #1a1a1a !important;
+}
+
+#main-content, #main-content>div {
+  background-color: #1a1a1a !important;
+  color: #bbb !important;
+}
+
+.Card, .Modal {
+    border-color: #535353 !important;
+}
+
+.Card, .Modal {
+    background-color: #2a2a2a !important;
+}
+
+.clickable, .fakelink {
+    color: #539bff !important;
+}
+
+.clickable:hover, .fakelink:hover {
+    color: #0f74ff !important;
+}
+
+.User.container a {
+    color: #539bff;
+}
+
+.User.container a:hover {
+    color: #0f74ff;
 }
 
 .avatar-and-ratings-row {
@@ -25,8 +51,6 @@
   --username-text-border: rgba(224, 112, 0, 0.5);
   --username-text-border: rgba(224, 112, 0, var(--username-text-border-opacity));
   
-  --username-text-color: #e0e000;
-  
   text-shadow: -1px -1px 1px var(--username-text-border),
                -1px 1px 1px var(--username-text-border),
                1px 1px 1px var(--username-text-border),
@@ -40,6 +64,10 @@
   font-size: 20pt;
   display: inline-block;
   padding: 3px;
+}
+
+.avatar-and-ratings-row .username .Player-username, .avatar-and-ratings-row .username .Player-rank, .GobanLineSummary .player .Player.supporter {
+  color: #dfba00 !important;
 }
 
 @keyframes profilePicAnim {
@@ -69,6 +97,40 @@
 
 .current-users-move {
   background-color: #2b2940 !important;
+}
+
+.GobanLineSummary {
+  color: #bbb !important;
+}
+
+.GobanLineSummary:hover {
+  background-color: #2b6980 !important;
+}
+
+.Player {
+  color: #9dc6ff !important;
+}
+
+.User .ratings-grid .rating-entry.active {
+  border-color: #329be0 !important;
+  background-color: #092d3e !important;
+}
+
+.User .ratings-grid .rating-entry:hover {
+  background-color: #092d3e !important;
+}
+
+.RatingsChartByGame .area {
+  fill: #092d3e !important;
+  stroke: #3587bc !important;
+}
+
+.RatingsChartByGame .deviation-area {
+  fill: #092d3e !important;
+}
+
+.RatingsChartByGame .chart .rating.line {
+  stroke: #329be0 !important;
 }
 
 @media (min-width: 915px) {
