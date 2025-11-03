@@ -10,35 +10,13 @@ body.light header.NavBar {
 }
 
 .Card,
-.Modal {
+.Modal,
+.avatar-and-ratings-row {
   border-color: #535353 !important;
-}
-
-.Card,
-.Modal {
-  background-color: #2a2a2a !important;
-}
-
-.clickable,
-.fakelink {
-  color: #539bff !important;
-}
-
-.clickable:hover,
-.fakelink:hover {
-  color: #0f74ff !important;
-}
-
-.User.container a {
-  color: #539bff;
-}
-
-.User.container a:hover {
-  color: #0f74ff;
+  background-color: #2a2a2aaa !important;
 }
 
 .avatar-and-ratings-row {
-  background: rgba(255, 255, 255, 0.05);
   padding: 5px 0;
   border-radius: 5px;
 }
@@ -70,6 +48,64 @@ body.light header.NavBar {
   animation: 3s textBorderAnim infinite;
 }
 
+@keyframes supporterAnim {
+  50% {
+    gap: 15px;
+  }
+}
+
+@keyframes supporterStarAnim {
+  0% {
+    rotate: 0deg;
+  }
+  100% {
+    rotate: 360deg;
+  }
+}
+
+.avatar-subtext h3 {
+  gap: 8px;
+  animation: 3s supporterAnim infinite;
+}
+
+.fa-star {
+  animation: 3s supporterStarAnim infinite;
+}
+
+.avatar-subtext {
+  --avatar-subtext-border: rgba(112, 224, 224, 0.5);
+  --avatar-subtext-border: rgba(
+    112,
+    224,
+    224,
+    var(--username-text-border-opacity)
+  );
+  text-shadow: -1px -1px 1px var(--avatar-subtext-border),
+    -1px 1px 1px var(--avatar-subtext-border),
+    1px 1px 1px var(--avatar-subtext-border),
+    1px -1px 1px var(--avatar-subtext-border);
+  animation: 3s textBorderAnim infinite;
+  color: rgba(0, 0, 0, 0.8)
+}
+
+.clickable,
+.fakelink {
+  color: #539bff !important;
+}
+
+.clickable:hover,
+.fakelink:hover {
+  color: #0f74ff !important;
+}
+
+.User.container a {
+  color: #539bff;
+}
+
+.User.container a:hover {
+  color: #0f74ff;
+}
+
 .avatar-and-ratings-row .username .Player-username {
   font-size: 20pt;
   display: inline-block;
@@ -84,7 +120,7 @@ body.light header.NavBar {
 
 @keyframes profilePicAnim {
   50% {
-    box-shadow: 0 0 3px 3px #329be088;
+    box-shadow: 0 0 3px 3px rgba(112, 224, 224, 0.68);
   }
 }
 
@@ -92,7 +128,8 @@ body.light header.NavBar {
   border-radius: 50%;
   display: block;
   animation: 3s profilePicAnim infinite;
-  box-shadow: 0 0 1px 1px #329be044;
+  box-shadow: 0 0 1px 1px rgba(112, 224, 224, 0.68);
+  margin: 10px;
 }
 
 .Card {
