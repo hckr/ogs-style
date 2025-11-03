@@ -157,6 +157,6 @@ body.light header.NavBar {
 }
 
 #main-content > div {
-  background-image: var(--matrix-background);
+  /* background-image in separate file */
   background-blend-mode: overlay;
 }
